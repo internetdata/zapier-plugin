@@ -51,7 +51,7 @@ export const asn = defineSearch({
     key: 'asn',
     noun: 'Autonomous System',
     display: {
-        label: 'Look Up AS',
+        label: 'Look Up Autonomous System',
         description: 'Finds an autonomous system\'s name, country, registry and allocation date, its prefixes, ' +
             'peers and upstreams, and the domains it hosts.',
     },
