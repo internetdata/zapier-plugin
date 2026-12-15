@@ -20,9 +20,10 @@ const LOOKUPS = [
 const MAX_DEPTH = 2;
 const SCALARS = { string: 'string', integer: 'integer', number: 'number', boolean: 'boolean' };
 const UPPER = new Set([
-    'a', 'aaaa', 'asn', 'cdn', 'cidr', 'cname', 'dma', 'dns', 'id', 'ip', 'isp', 'mx', 'ns', 'ptr', 'rdap', 'rpki',
-    'smtp', 'ssh', 'tls', 'ttl', 'txt', 'url', 'utc', 'vpn', 'whois',
+    'a', 'aaaa', 'asn', 'cdn', 'cidr', 'cname', 'dma', 'dns', 'fp', 'id', 'ip', 'isp', 'mcc', 'mnc', 'mx', 'ns', 'ok',
+    'ptr', 'rdap', 'rpki', 'rwhois', 'smtp', 'ssh', 'tls', 'ttl', 'txt', 'url', 'utc', 'vpn', 'whois',
 ]);
+const SPELLED = { bittorrent: 'BitTorrent', ips: 'IPs', ipv4: 'IPv4', ipv6: 'IPv6' };
 
 await main();
 
@@ -123,6 +124,9 @@ function typeOf(schema) {
 
 function label(key) {
     return key.split(/__|_/).map((word) => {
+        if (SPELLED[word]) {
+            return SPELLED[word];
+        }
         if (UPPER.has(word)) {
             return word.toUpperCase();
         }

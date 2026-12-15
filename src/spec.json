@@ -229,7 +229,7 @@
             },
             {
                 "key": "is_bittorrent",
-                "label": "Is Bittorrent",
+                "label": "Is BitTorrent",
                 "type": "boolean"
             },
             {
@@ -557,12 +557,12 @@
             },
             {
                 "key": "carrier__mcc",
-                "label": "Carrier Mcc",
+                "label": "Carrier MCC",
                 "type": "string"
             },
             {
                 "key": "carrier__mnc",
-                "label": "Carrier Mnc",
+                "label": "Carrier MNC",
                 "type": "string"
             },
             {
@@ -622,12 +622,12 @@
             },
             {
                 "key": "ssh__host_key_fp",
-                "label": "SSH Host Key Fp",
+                "label": "SSH Host Key FP",
                 "type": "string"
             },
             {
                 "key": "ssh__session_ok",
-                "label": "SSH Session Ok",
+                "label": "SSH Session OK",
                 "type": "boolean"
             },
             {
@@ -652,7 +652,7 @@
             },
             {
                 "key": "smtp__session_ok",
-                "label": "SMTP Session Ok",
+                "label": "SMTP Session OK",
                 "type": "boolean"
             },
             {
@@ -697,52 +697,52 @@
             },
             {
                 "key": "bittorrent__verified",
-                "label": "Bittorrent Verified",
+                "label": "BitTorrent Verified",
                 "type": "boolean"
             },
             {
                 "key": "bittorrent__id_matches_ip",
-                "label": "Bittorrent ID Matches IP",
+                "label": "BitTorrent ID Matches IP",
                 "type": "boolean"
             },
             {
                 "key": "bittorrent__first_seen",
-                "label": "Bittorrent First Seen",
+                "label": "BitTorrent First Seen",
                 "type": "string"
             },
             {
                 "key": "bittorrent__last_seen",
-                "label": "Bittorrent Last Seen",
+                "label": "BitTorrent Last Seen",
                 "type": "string"
             },
             {
                 "key": "bittorrent__last_reachable",
-                "label": "Bittorrent Last Reachable",
+                "label": "BitTorrent Last Reachable",
                 "type": "string"
             },
             {
                 "key": "bittorrent__days_seen",
-                "label": "Bittorrent Days Seen",
+                "label": "BitTorrent Days Seen",
                 "type": "integer"
             },
             {
                 "key": "bittorrent__num_ports",
-                "label": "Bittorrent Num Ports",
+                "label": "BitTorrent Num Ports",
                 "type": "integer"
             },
             {
                 "key": "bittorrent__peak_num_ports",
-                "label": "Bittorrent Peak Num Ports",
+                "label": "BitTorrent Peak Num Ports",
                 "type": "integer"
             },
             {
                 "key": "bittorrent__indexer",
-                "label": "Bittorrent Indexer",
+                "label": "BitTorrent Indexer",
                 "type": "boolean"
             },
             {
                 "key": "bittorrent__clients",
-                "label": "Bittorrent Clients",
+                "label": "BitTorrent Clients",
                 "type": "string",
                 "list": true
             },
@@ -993,32 +993,32 @@
             },
             {
                 "key": "rwhois__id",
-                "label": "Rwhois ID",
+                "label": "RWHOIS ID",
                 "type": "string"
             },
             {
                 "key": "rwhois__name",
-                "label": "Rwhois Name",
+                "label": "RWHOIS Name",
                 "type": "string"
             },
             {
                 "key": "rwhois__country",
-                "label": "Rwhois Country",
+                "label": "RWHOIS Country",
                 "type": "string"
             },
             {
                 "key": "rwhois__source",
-                "label": "Rwhois Source",
+                "label": "RWHOIS Source",
                 "type": "string"
             },
             {
                 "key": "rwhois__domain",
-                "label": "Rwhois Domain",
+                "label": "RWHOIS Domain",
                 "type": "string"
             },
             {
                 "key": "rwhois__abuse_email",
-                "label": "Rwhois Abuse Email",
+                "label": "RWHOIS Abuse Email",
                 "type": "string"
             },
             {
@@ -1206,7 +1206,7 @@
             },
             {
                 "key": "num_ips",
-                "label": "Num Ips",
+                "label": "Num IPs",
                 "type": "integer"
             },
             {
@@ -1596,7 +1596,7 @@
             },
             {
                 "key": "ip_ranges__ipv4",
-                "label": "IP Ranges Ipv4",
+                "label": "IP Ranges IPv4",
                 "type": "integer"
             },
             {
