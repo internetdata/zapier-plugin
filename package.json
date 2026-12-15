@@ -1,0 +1,38 @@
+{
+    "name": "internetdata-zapier",
+    "version": "1.0.0",
+    "description": "Look up IP addresses, ASNs and domains in InternetData from Zapier.",
+    "license": "MIT",
+    "private": true,
+    "type": "module",
+    "exports": "./dist/index.js",
+    "homepage": "https://internetdata.io",
+    "author": {
+        "name": "InternetData",
+        "email": "support@internetdata.io"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/internetdata/zapier-plugin.git"
+    },
+    "engines": {
+        "node": ">=22"
+    },
+    "scripts": {
+        "build": "rm -rf dist && tsc",
+        "_zapier-build": "npm run build",
+        "typecheck": "tsc --noEmit",
+        "lint": "eslint",
+        "test": "npm run build && node --test test/*.test.mjs",
+        "spec": "node scripts/spec.mjs"
+    },
+    "dependencies": {
+        "zapier-platform-core": "19.3.0"
+    },
+    "devDependencies": {
+        "@mslmio/eslint-config": "^2.7.0",
+        "@types/node": "^24.19.4",
+        "eslint": "^10.16.0",
+        "typescript": "^6.0.3"
+    }
+}

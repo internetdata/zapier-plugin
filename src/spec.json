@@ -1,0 +1,1678 @@
+{
+    "ip": {
+        "sample": {
+            "ip": "146.70.116.130",
+            "is_bogon": false,
+            "is_vpn": true,
+            "is_tor": false,
+            "is_relay": false,
+            "is_resproxy": false,
+            "is_dcproxy": false,
+            "is_mobproxy": false,
+            "is_ispproxy": false,
+            "is_pubproxy": false,
+            "is_hosting": true,
+            "is_cdn": false,
+            "is_bot": false,
+            "is_anycast": false,
+            "is_carrier": false,
+            "is_satellite": false,
+            "is_ssh": false,
+            "is_smtp": false,
+            "is_web": false,
+            "is_dns_resolver": false,
+            "is_bittorrent": false,
+            "location": {
+                "continent": "EU",
+                "continent_name": "Europe",
+                "country": "AT",
+                "country_name": "Austria",
+                "timezone": "Europe/Vienna",
+                "currency_code": "EUR",
+                "currency_name": "Euro",
+                "currency_symbol": "€",
+                "flag_emoji": "🇦🇹",
+                "flag_unicode": "U+1F1E6 U+1F1F9",
+                "region": "Vienna",
+                "region_code": "AT-9",
+                "city": "Vienna",
+                "postal_code": "1230",
+                "latitude": 48.20849,
+                "longitude": 16.37208,
+                "accuracy_radius": 10,
+                "geoname_id": "2761369",
+                "dma_code": "",
+                "last_changed": "2026-10-06"
+            },
+            "vpn": {
+                "provider": "mullvad",
+                "provider_name": "Mullvad",
+                "confidence": "high",
+                "last_seen": "2026-11-13"
+            },
+            "tor": {},
+            "relay": {},
+            "resproxy": {},
+            "dcproxy": {},
+            "mobproxy": {},
+            "ispproxy": {},
+            "pubproxy": {},
+            "hosting": {
+                "provider": "m247",
+                "provider_name": "M247",
+                "confidence": "high",
+                "last_seen": "2026-11-13"
+            },
+            "cdn": {},
+            "bot": {},
+            "carrier": {},
+            "satellite": {},
+            "ssh": {},
+            "smtp": {},
+            "web": [],
+            "dns_resolver": {},
+            "bittorrent": {},
+            "asn": {
+                "asn": 9009,
+                "name": "M247 Europe SRL",
+                "domain": "m247global.com",
+                "type": "hosting",
+                "prefix": "146.70.116.0/24",
+                "country": "RO",
+                "rpki_status": "not_found"
+            },
+            "company": {
+                "name": "M247 LTD Vienna Infrastructure",
+                "domain": "m247.ro",
+                "type": "hosting",
+                "country": "AT"
+            },
+            "hostname": "",
+            "abuse": {
+                "email": "abuse@m247.ro",
+                "name": "M247 Europe",
+                "phone": "",
+                "address": "Sos. Fabrica de Glucoza, Nr 11B, etaj 1, Sector 2, Bucuresti Romania",
+                "country": "AT",
+                "network": "146.70.116.0-146.70.116.255",
+                "validated": false,
+                "unvalidated_since": ""
+            },
+            "whois": {
+                "id": "M247-LTD-Vienna",
+                "name": "M247 Vienna",
+                "org": "ORG-MES59-RIPE",
+                "country": "AT",
+                "status": "LEGACY",
+                "source": "ripe",
+                "domain": "m247.ro",
+                "abuse_email": "abuse@m247.ro",
+                "asn": 9009
+            },
+            "rwhois": {
+                "id": "",
+                "name": "",
+                "country": "",
+                "source": "",
+                "domain": "",
+                "abuse_email": ""
+            },
+            "reverse_ip": {
+                "total": 0,
+                "domains": []
+            },
+            "hosted_domains": {
+                "total": 0,
+                "domains": []
+            }
+        },
+        "outputFields": [
+            {
+                "key": "ip",
+                "label": "IP",
+                "type": "string"
+            },
+            {
+                "key": "is_bogon",
+                "label": "Is Bogon",
+                "type": "boolean"
+            },
+            {
+                "key": "is_vpn",
+                "label": "Is VPN",
+                "type": "boolean"
+            },
+            {
+                "key": "is_tor",
+                "label": "Is Tor",
+                "type": "boolean"
+            },
+            {
+                "key": "is_relay",
+                "label": "Is Relay",
+                "type": "boolean"
+            },
+            {
+                "key": "is_resproxy",
+                "label": "Is Resproxy",
+                "type": "boolean"
+            },
+            {
+                "key": "is_dcproxy",
+                "label": "Is Dcproxy",
+                "type": "boolean"
+            },
+            {
+                "key": "is_mobproxy",
+                "label": "Is Mobproxy",
+                "type": "boolean"
+            },
+            {
+                "key": "is_ispproxy",
+                "label": "Is Ispproxy",
+                "type": "boolean"
+            },
+            {
+                "key": "is_pubproxy",
+                "label": "Is Pubproxy",
+                "type": "boolean"
+            },
+            {
+                "key": "is_hosting",
+                "label": "Is Hosting",
+                "type": "boolean"
+            },
+            {
+                "key": "is_cdn",
+                "label": "Is CDN",
+                "type": "boolean"
+            },
+            {
+                "key": "is_bot",
+                "label": "Is Bot",
+                "type": "boolean"
+            },
+            {
+                "key": "is_anycast",
+                "label": "Is Anycast",
+                "type": "boolean"
+            },
+            {
+                "key": "is_carrier",
+                "label": "Is Carrier",
+                "type": "boolean"
+            },
+            {
+                "key": "is_satellite",
+                "label": "Is Satellite",
+                "type": "boolean"
+            },
+            {
+                "key": "is_ssh",
+                "label": "Is SSH",
+                "type": "boolean"
+            },
+            {
+                "key": "is_smtp",
+                "label": "Is SMTP",
+                "type": "boolean"
+            },
+            {
+                "key": "is_web",
+                "label": "Is Web",
+                "type": "boolean"
+            },
+            {
+                "key": "is_dns_resolver",
+                "label": "Is DNS Resolver",
+                "type": "boolean"
+            },
+            {
+                "key": "is_bittorrent",
+                "label": "Is Bittorrent",
+                "type": "boolean"
+            },
+            {
+                "key": "vpn__provider",
+                "label": "VPN Provider",
+                "type": "string"
+            },
+            {
+                "key": "vpn__provider_name",
+                "label": "VPN Provider Name",
+                "type": "string"
+            },
+            {
+                "key": "vpn__confidence",
+                "label": "VPN Confidence",
+                "type": "string"
+            },
+            {
+                "key": "vpn__last_seen",
+                "label": "VPN Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "tor__provider",
+                "label": "Tor Provider",
+                "type": "string"
+            },
+            {
+                "key": "tor__provider_name",
+                "label": "Tor Provider Name",
+                "type": "string"
+            },
+            {
+                "key": "tor__confidence",
+                "label": "Tor Confidence",
+                "type": "string"
+            },
+            {
+                "key": "tor__last_seen",
+                "label": "Tor Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "relay__provider",
+                "label": "Relay Provider",
+                "type": "string"
+            },
+            {
+                "key": "relay__provider_name",
+                "label": "Relay Provider Name",
+                "type": "string"
+            },
+            {
+                "key": "relay__confidence",
+                "label": "Relay Confidence",
+                "type": "string"
+            },
+            {
+                "key": "relay__last_seen",
+                "label": "Relay Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "resproxy__provider",
+                "label": "Resproxy Provider",
+                "type": "string"
+            },
+            {
+                "key": "resproxy__provider_name",
+                "label": "Resproxy Provider Name",
+                "type": "string"
+            },
+            {
+                "key": "resproxy__first_seen",
+                "label": "Resproxy First Seen",
+                "type": "string"
+            },
+            {
+                "key": "resproxy__last_seen",
+                "label": "Resproxy Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "resproxy__hits",
+                "label": "Resproxy Hits",
+                "type": "integer"
+            },
+            {
+                "key": "resproxy__hits_days_pct",
+                "label": "Resproxy Hits Days Pct",
+                "type": "integer"
+            },
+            {
+                "key": "resproxy__providers_num",
+                "label": "Resproxy Providers Num",
+                "type": "integer"
+            },
+            {
+                "key": "dcproxy__provider",
+                "label": "Dcproxy Provider",
+                "type": "string"
+            },
+            {
+                "key": "dcproxy__provider_name",
+                "label": "Dcproxy Provider Name",
+                "type": "string"
+            },
+            {
+                "key": "dcproxy__first_seen",
+                "label": "Dcproxy First Seen",
+                "type": "string"
+            },
+            {
+                "key": "dcproxy__last_seen",
+                "label": "Dcproxy Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "dcproxy__hits",
+                "label": "Dcproxy Hits",
+                "type": "integer"
+            },
+            {
+                "key": "dcproxy__hits_days_pct",
+                "label": "Dcproxy Hits Days Pct",
+                "type": "integer"
+            },
+            {
+                "key": "dcproxy__providers_num",
+                "label": "Dcproxy Providers Num",
+                "type": "integer"
+            },
+            {
+                "key": "mobproxy__provider",
+                "label": "Mobproxy Provider",
+                "type": "string"
+            },
+            {
+                "key": "mobproxy__provider_name",
+                "label": "Mobproxy Provider Name",
+                "type": "string"
+            },
+            {
+                "key": "mobproxy__first_seen",
+                "label": "Mobproxy First Seen",
+                "type": "string"
+            },
+            {
+                "key": "mobproxy__last_seen",
+                "label": "Mobproxy Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "mobproxy__hits",
+                "label": "Mobproxy Hits",
+                "type": "integer"
+            },
+            {
+                "key": "mobproxy__hits_days_pct",
+                "label": "Mobproxy Hits Days Pct",
+                "type": "integer"
+            },
+            {
+                "key": "mobproxy__providers_num",
+                "label": "Mobproxy Providers Num",
+                "type": "integer"
+            },
+            {
+                "key": "ispproxy__provider",
+                "label": "Ispproxy Provider",
+                "type": "string"
+            },
+            {
+                "key": "ispproxy__provider_name",
+                "label": "Ispproxy Provider Name",
+                "type": "string"
+            },
+            {
+                "key": "ispproxy__first_seen",
+                "label": "Ispproxy First Seen",
+                "type": "string"
+            },
+            {
+                "key": "ispproxy__last_seen",
+                "label": "Ispproxy Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "ispproxy__confidence",
+                "label": "Ispproxy Confidence",
+                "type": "string"
+            },
+            {
+                "key": "pubproxy__entry",
+                "label": "Pubproxy Entry",
+                "type": "boolean"
+            },
+            {
+                "key": "pubproxy__exit",
+                "label": "Pubproxy Exit",
+                "type": "boolean"
+            },
+            {
+                "key": "pubproxy__protocols",
+                "label": "Pubproxy Protocols",
+                "type": "string",
+                "list": true
+            },
+            {
+                "key": "pubproxy__num_ports",
+                "label": "Pubproxy Num Ports",
+                "type": "integer"
+            },
+            {
+                "key": "pubproxy__num_proxies",
+                "label": "Pubproxy Num Proxies",
+                "type": "integer"
+            },
+            {
+                "key": "pubproxy__last_seen",
+                "label": "Pubproxy Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "pubproxy__last_usable",
+                "label": "Pubproxy Last Usable",
+                "type": "string"
+            },
+            {
+                "key": "hosting__provider",
+                "label": "Hosting Provider",
+                "type": "string"
+            },
+            {
+                "key": "hosting__provider_name",
+                "label": "Hosting Provider Name",
+                "type": "string"
+            },
+            {
+                "key": "hosting__confidence",
+                "label": "Hosting Confidence",
+                "type": "string"
+            },
+            {
+                "key": "hosting__last_seen",
+                "label": "Hosting Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "cdn__provider",
+                "label": "CDN Provider",
+                "type": "string"
+            },
+            {
+                "key": "cdn__provider_name",
+                "label": "CDN Provider Name",
+                "type": "string"
+            },
+            {
+                "key": "cdn__confidence",
+                "label": "CDN Confidence",
+                "type": "string"
+            },
+            {
+                "key": "cdn__last_seen",
+                "label": "CDN Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "bot__provider",
+                "label": "Bot Provider",
+                "type": "string"
+            },
+            {
+                "key": "bot__provider_name",
+                "label": "Bot Provider Name",
+                "type": "string"
+            },
+            {
+                "key": "bot__agents",
+                "label": "Bot Agents",
+                "type": "string",
+                "list": true
+            },
+            {
+                "key": "bot__categories",
+                "label": "Bot Categories",
+                "type": "string",
+                "list": true
+            },
+            {
+                "key": "bot__verified",
+                "label": "Bot Verified",
+                "type": "boolean"
+            },
+            {
+                "key": "bot__identity",
+                "label": "Bot Identity",
+                "type": "string"
+            },
+            {
+                "key": "bot__verified_by",
+                "label": "Bot Verified By",
+                "type": "string"
+            },
+            {
+                "key": "bot__confidence",
+                "label": "Bot Confidence",
+                "type": "string"
+            },
+            {
+                "key": "bot__first_seen",
+                "label": "Bot First Seen",
+                "type": "string"
+            },
+            {
+                "key": "bot__last_seen",
+                "label": "Bot Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "carrier__name",
+                "label": "Carrier Name",
+                "type": "string"
+            },
+            {
+                "key": "carrier__mcc",
+                "label": "Carrier Mcc",
+                "type": "string"
+            },
+            {
+                "key": "carrier__mnc",
+                "label": "Carrier Mnc",
+                "type": "string"
+            },
+            {
+                "key": "carrier__country",
+                "label": "Carrier Country",
+                "type": "string"
+            },
+            {
+                "key": "carrier__confidence",
+                "label": "Carrier Confidence",
+                "type": "string"
+            },
+            {
+                "key": "satellite__provider",
+                "label": "Satellite Provider",
+                "type": "string"
+            },
+            {
+                "key": "satellite__provider_name",
+                "label": "Satellite Provider Name",
+                "type": "string"
+            },
+            {
+                "key": "satellite__orbit",
+                "label": "Satellite Orbit",
+                "type": "string"
+            },
+            {
+                "key": "satellite__segment",
+                "label": "Satellite Segment",
+                "type": "string"
+            },
+            {
+                "key": "satellite__country",
+                "label": "Satellite Country",
+                "type": "string"
+            },
+            {
+                "key": "satellite__asn",
+                "label": "Satellite ASN",
+                "type": "integer"
+            },
+            {
+                "key": "satellite__confidence",
+                "label": "Satellite Confidence",
+                "type": "string"
+            },
+            {
+                "key": "ssh__port",
+                "label": "SSH Port",
+                "type": "integer"
+            },
+            {
+                "key": "ssh__banner",
+                "label": "SSH Banner",
+                "type": "string"
+            },
+            {
+                "key": "ssh__host_key_fp",
+                "label": "SSH Host Key Fp",
+                "type": "string"
+            },
+            {
+                "key": "ssh__session_ok",
+                "label": "SSH Session Ok",
+                "type": "boolean"
+            },
+            {
+                "key": "ssh__first_seen",
+                "label": "SSH First Seen",
+                "type": "string"
+            },
+            {
+                "key": "ssh__last_seen",
+                "label": "SSH Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "smtp__port",
+                "label": "SMTP Port",
+                "type": "integer"
+            },
+            {
+                "key": "smtp__banner",
+                "label": "SMTP Banner",
+                "type": "string"
+            },
+            {
+                "key": "smtp__session_ok",
+                "label": "SMTP Session Ok",
+                "type": "boolean"
+            },
+            {
+                "key": "smtp__first_seen",
+                "label": "SMTP First Seen",
+                "type": "string"
+            },
+            {
+                "key": "smtp__last_seen",
+                "label": "SMTP Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "dns_resolver__port",
+                "label": "DNS Resolver Port",
+                "type": "integer"
+            },
+            {
+                "key": "dns_resolver__recursion_available",
+                "label": "DNS Resolver Recursion Available",
+                "type": "boolean"
+            },
+            {
+                "key": "dns_resolver__rcode",
+                "label": "DNS Resolver Rcode",
+                "type": "integer"
+            },
+            {
+                "key": "dns_resolver__answer_correct",
+                "label": "DNS Resolver Answer Correct",
+                "type": "boolean"
+            },
+            {
+                "key": "dns_resolver__first_seen",
+                "label": "DNS Resolver First Seen",
+                "type": "string"
+            },
+            {
+                "key": "dns_resolver__last_seen",
+                "label": "DNS Resolver Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "bittorrent__verified",
+                "label": "Bittorrent Verified",
+                "type": "boolean"
+            },
+            {
+                "key": "bittorrent__id_matches_ip",
+                "label": "Bittorrent ID Matches IP",
+                "type": "boolean"
+            },
+            {
+                "key": "bittorrent__first_seen",
+                "label": "Bittorrent First Seen",
+                "type": "string"
+            },
+            {
+                "key": "bittorrent__last_seen",
+                "label": "Bittorrent Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "bittorrent__last_reachable",
+                "label": "Bittorrent Last Reachable",
+                "type": "string"
+            },
+            {
+                "key": "bittorrent__days_seen",
+                "label": "Bittorrent Days Seen",
+                "type": "integer"
+            },
+            {
+                "key": "bittorrent__num_ports",
+                "label": "Bittorrent Num Ports",
+                "type": "integer"
+            },
+            {
+                "key": "bittorrent__peak_num_ports",
+                "label": "Bittorrent Peak Num Ports",
+                "type": "integer"
+            },
+            {
+                "key": "bittorrent__indexer",
+                "label": "Bittorrent Indexer",
+                "type": "boolean"
+            },
+            {
+                "key": "bittorrent__clients",
+                "label": "Bittorrent Clients",
+                "type": "string",
+                "list": true
+            },
+            {
+                "key": "location__continent",
+                "label": "Location Continent",
+                "type": "string"
+            },
+            {
+                "key": "location__continent_name",
+                "label": "Location Continent Name",
+                "type": "string"
+            },
+            {
+                "key": "location__country",
+                "label": "Location Country",
+                "type": "string"
+            },
+            {
+                "key": "location__country_name",
+                "label": "Location Country Name",
+                "type": "string"
+            },
+            {
+                "key": "location__timezone",
+                "label": "Location Timezone",
+                "type": "string"
+            },
+            {
+                "key": "location__currency_code",
+                "label": "Location Currency Code",
+                "type": "string"
+            },
+            {
+                "key": "location__currency_name",
+                "label": "Location Currency Name",
+                "type": "string"
+            },
+            {
+                "key": "location__currency_symbol",
+                "label": "Location Currency Symbol",
+                "type": "string"
+            },
+            {
+                "key": "location__flag_emoji",
+                "label": "Location Flag Emoji",
+                "type": "string"
+            },
+            {
+                "key": "location__flag_unicode",
+                "label": "Location Flag Unicode",
+                "type": "string"
+            },
+            {
+                "key": "location__region",
+                "label": "Location Region",
+                "type": "string"
+            },
+            {
+                "key": "location__region_code",
+                "label": "Location Region Code",
+                "type": "string"
+            },
+            {
+                "key": "location__city",
+                "label": "Location City",
+                "type": "string"
+            },
+            {
+                "key": "location__postal_code",
+                "label": "Location Postal Code",
+                "type": "string"
+            },
+            {
+                "key": "location__latitude",
+                "label": "Location Latitude",
+                "type": "number"
+            },
+            {
+                "key": "location__longitude",
+                "label": "Location Longitude",
+                "type": "number"
+            },
+            {
+                "key": "location__accuracy_radius",
+                "label": "Location Accuracy Radius",
+                "type": "integer"
+            },
+            {
+                "key": "location__geoname_id",
+                "label": "Location Geoname ID",
+                "type": "string"
+            },
+            {
+                "key": "location__dma_code",
+                "label": "Location DMA Code",
+                "type": "string"
+            },
+            {
+                "key": "location__last_changed",
+                "label": "Location Last Changed",
+                "type": "string"
+            },
+            {
+                "key": "asn__asn",
+                "label": "ASN ASN",
+                "type": "integer"
+            },
+            {
+                "key": "asn__name",
+                "label": "ASN Name",
+                "type": "string"
+            },
+            {
+                "key": "asn__domain",
+                "label": "ASN Domain",
+                "type": "string"
+            },
+            {
+                "key": "asn__type",
+                "label": "ASN Type",
+                "type": "string"
+            },
+            {
+                "key": "asn__prefix",
+                "label": "ASN Prefix",
+                "type": "string"
+            },
+            {
+                "key": "asn__country",
+                "label": "ASN Country",
+                "type": "string"
+            },
+            {
+                "key": "asn__rpki_status",
+                "label": "ASN RPKI Status",
+                "type": "string"
+            },
+            {
+                "key": "company__name",
+                "label": "Company Name",
+                "type": "string"
+            },
+            {
+                "key": "company__domain",
+                "label": "Company Domain",
+                "type": "string"
+            },
+            {
+                "key": "company__type",
+                "label": "Company Type",
+                "type": "string"
+            },
+            {
+                "key": "company__country",
+                "label": "Company Country",
+                "type": "string"
+            },
+            {
+                "key": "hostname",
+                "label": "Hostname",
+                "type": "string"
+            },
+            {
+                "key": "abuse__email",
+                "label": "Abuse Email",
+                "type": "string"
+            },
+            {
+                "key": "abuse__name",
+                "label": "Abuse Name",
+                "type": "string"
+            },
+            {
+                "key": "abuse__phone",
+                "label": "Abuse Phone",
+                "type": "string"
+            },
+            {
+                "key": "abuse__address",
+                "label": "Abuse Address",
+                "type": "string"
+            },
+            {
+                "key": "abuse__country",
+                "label": "Abuse Country",
+                "type": "string"
+            },
+            {
+                "key": "abuse__network",
+                "label": "Abuse Network",
+                "type": "string"
+            },
+            {
+                "key": "abuse__validated",
+                "label": "Abuse Validated",
+                "type": "boolean"
+            },
+            {
+                "key": "abuse__unvalidated_since",
+                "label": "Abuse Unvalidated Since",
+                "type": "string"
+            },
+            {
+                "key": "whois__id",
+                "label": "WHOIS ID",
+                "type": "string"
+            },
+            {
+                "key": "whois__name",
+                "label": "WHOIS Name",
+                "type": "string"
+            },
+            {
+                "key": "whois__org",
+                "label": "WHOIS Org",
+                "type": "string"
+            },
+            {
+                "key": "whois__country",
+                "label": "WHOIS Country",
+                "type": "string"
+            },
+            {
+                "key": "whois__status",
+                "label": "WHOIS Status",
+                "type": "string"
+            },
+            {
+                "key": "whois__source",
+                "label": "WHOIS Source",
+                "type": "string"
+            },
+            {
+                "key": "whois__domain",
+                "label": "WHOIS Domain",
+                "type": "string"
+            },
+            {
+                "key": "whois__abuse_email",
+                "label": "WHOIS Abuse Email",
+                "type": "string"
+            },
+            {
+                "key": "whois__asn",
+                "label": "WHOIS ASN",
+                "type": "integer"
+            },
+            {
+                "key": "rwhois__id",
+                "label": "Rwhois ID",
+                "type": "string"
+            },
+            {
+                "key": "rwhois__name",
+                "label": "Rwhois Name",
+                "type": "string"
+            },
+            {
+                "key": "rwhois__country",
+                "label": "Rwhois Country",
+                "type": "string"
+            },
+            {
+                "key": "rwhois__source",
+                "label": "Rwhois Source",
+                "type": "string"
+            },
+            {
+                "key": "rwhois__domain",
+                "label": "Rwhois Domain",
+                "type": "string"
+            },
+            {
+                "key": "rwhois__abuse_email",
+                "label": "Rwhois Abuse Email",
+                "type": "string"
+            },
+            {
+                "key": "reverse_ip__total",
+                "label": "Reverse IP Total",
+                "type": "integer"
+            },
+            {
+                "key": "reverse_ip__domains",
+                "label": "Reverse IP Domains",
+                "type": "string",
+                "list": true
+            },
+            {
+                "key": "hosted_domains__total",
+                "label": "Hosted Domains Total",
+                "type": "integer"
+            },
+            {
+                "key": "hosted_domains__domains",
+                "label": "Hosted Domains Domains",
+                "type": "string",
+                "list": true
+            },
+            {
+                "key": "user_agent__agent",
+                "label": "User Agent Agent",
+                "type": "string"
+            },
+            {
+                "key": "user_agent__kind",
+                "label": "User Agent Kind",
+                "type": "string"
+            },
+            {
+                "key": "user_agent__verdict",
+                "label": "User Agent Verdict",
+                "type": "string"
+            }
+        ]
+    },
+    "asn": {
+        "sample": {
+            "asn": 9009,
+            "name": "M247 Europe SRL",
+            "country": "RO",
+            "registry": "ripe",
+            "allocated": "2005-06-06",
+            "domain": "m247global.com",
+            "type": "hosting",
+            "num_ips": 1615872,
+            "num_prefixes4": 4510,
+            "num_prefixes6": 807,
+            "rpki_valid": 2972,
+            "rpki_invalid": 50,
+            "rpki_not_found": 2295,
+            "whois": {
+                "abuse": "",
+                "abuse_city": "",
+                "abuse_country": "",
+                "abuse_email": "abuse@m247.ro",
+                "abuse_kind": "role",
+                "abuse_name": "M247 Europe",
+                "abuse_phone": "",
+                "abuse_unvalidated_since": "",
+                "abuse_validated": "",
+                "admin": "",
+                "admin_city": "",
+                "admin_country": "",
+                "admin_email": "",
+                "admin_kind": "",
+                "admin_name": "",
+                "admin_phone": "",
+                "country": "RO",
+                "created": "2011-04-11",
+                "descr": "",
+                "handle": "M247",
+                "maintainer": "RIPE-NCC-END-MNT|M247-EU-MNT",
+                "maintainer_email": "",
+                "name": "M247 Europe SRL",
+                "org": "ORG-MES6-RIPE",
+                "org_address": "11B Sos. Fabrica de Glucoza, 1st floor District 2, 020331, Bucharest, ROMANIA",
+                "org_city": "",
+                "org_country": "RO",
+                "org_name": "M247 Europe SRL",
+                "remarks": "",
+                "source": "ripe",
+                "status": "ASSIGNED",
+                "tech": "",
+                "tech_city": "",
+                "tech_country": "",
+                "tech_email": "",
+                "tech_kind": "",
+                "tech_name": "",
+                "tech_phone": "",
+                "updated": "2023-03-15"
+            },
+            "prefixes": [
+                {
+                    "prefix": "2.56.16.0/22",
+                    "peer_count": 17,
+                    "rpki_status": "not_found",
+                    "first_seen": "2026-10-02",
+                    "country": "VN",
+                    "size": 1024,
+                    "other_origins": []
+                },
+                {
+                    "prefix": "2001:550:1d05::/48",
+                    "peer_count": 19,
+                    "rpki_status": "not_found",
+                    "first_seen": "2026-10-02",
+                    "country": "US",
+                    "size": 0,
+                    "other_origins": []
+                }
+            ],
+            "rank": 341,
+            "tier1": false,
+            "num_upstreams": 18,
+            "upstreams": [
+                174,
+                260
+            ],
+            "num_peers": 1018,
+            "peers": [
+                42,
+                286
+            ],
+            "num_downstreams": 146,
+            "downstreams": [
+                3210,
+                3503
+            ],
+            "reverse_asn": {
+                "total": 51759,
+                "domains": [
+                    "fotopedia.com",
+                    "kissfm.ro"
+                ]
+            },
+            "hosted_domains": {
+                "total": 51759,
+                "domains": [
+                    "fotopedia.com",
+                    "kissfm.ro"
+                ]
+            }
+        },
+        "outputFields": [
+            {
+                "key": "asn",
+                "label": "ASN",
+                "type": "integer"
+            },
+            {
+                "key": "name",
+                "label": "Name",
+                "type": "string"
+            },
+            {
+                "key": "country",
+                "label": "Country",
+                "type": "string"
+            },
+            {
+                "key": "registry",
+                "label": "Registry",
+                "type": "string"
+            },
+            {
+                "key": "allocated",
+                "label": "Allocated",
+                "type": "string"
+            },
+            {
+                "key": "domain",
+                "label": "Domain",
+                "type": "string"
+            },
+            {
+                "key": "type",
+                "label": "Type",
+                "type": "string"
+            },
+            {
+                "key": "num_ips",
+                "label": "Num Ips",
+                "type": "integer"
+            },
+            {
+                "key": "num_prefixes4",
+                "label": "Num Prefixes4",
+                "type": "integer"
+            },
+            {
+                "key": "num_prefixes6",
+                "label": "Num Prefixes6",
+                "type": "integer"
+            },
+            {
+                "key": "rpki_valid",
+                "label": "RPKI Valid",
+                "type": "integer"
+            },
+            {
+                "key": "rpki_invalid",
+                "label": "RPKI Invalid",
+                "type": "integer"
+            },
+            {
+                "key": "rpki_not_found",
+                "label": "RPKI Not Found",
+                "type": "integer"
+            },
+            {
+                "key": "rank",
+                "label": "Rank",
+                "type": "integer"
+            },
+            {
+                "key": "tier1",
+                "label": "Tier1",
+                "type": "boolean"
+            },
+            {
+                "key": "num_upstreams",
+                "label": "Num Upstreams",
+                "type": "integer"
+            },
+            {
+                "key": "upstreams",
+                "label": "Upstreams",
+                "type": "integer",
+                "list": true
+            },
+            {
+                "key": "num_peers",
+                "label": "Num Peers",
+                "type": "integer"
+            },
+            {
+                "key": "peers",
+                "label": "Peers",
+                "type": "integer",
+                "list": true
+            },
+            {
+                "key": "num_downstreams",
+                "label": "Num Downstreams",
+                "type": "integer"
+            },
+            {
+                "key": "downstreams",
+                "label": "Downstreams",
+                "type": "integer",
+                "list": true
+            },
+            {
+                "key": "reverse_asn__total",
+                "label": "Reverse ASN Total",
+                "type": "integer"
+            },
+            {
+                "key": "reverse_asn__domains",
+                "label": "Reverse ASN Domains",
+                "type": "string",
+                "list": true
+            },
+            {
+                "key": "hosted_domains__total",
+                "label": "Hosted Domains Total",
+                "type": "integer"
+            },
+            {
+                "key": "hosted_domains__domains",
+                "label": "Hosted Domains Domains",
+                "type": "string",
+                "list": true
+            }
+        ]
+    },
+    "domain": {
+        "sample": {
+            "domain": "example.com",
+            "is_registered": true,
+            "is_disposable": false,
+            "has_a": true,
+            "has_aaaa": true,
+            "has_mx": true,
+            "has_ns": true,
+            "has_cname": false,
+            "dns": {
+                "a": [
+                    {
+                        "ip": "192.0.2.10",
+                        "last_seen": "2026-11-08"
+                    }
+                ],
+                "aaaa": [
+                    {
+                        "ip": "2001:db8::10",
+                        "last_seen": "2026-11-08"
+                    }
+                ],
+                "mx": [
+                    {
+                        "priority": 10,
+                        "host": "mail.example.com",
+                        "last_seen": "2026-11-08"
+                    }
+                ],
+                "ns": [
+                    {
+                        "host": "ns1.example.com",
+                        "last_seen": "2026-11-08"
+                    },
+                    {
+                        "host": "ns2.example.com",
+                        "last_seen": "2026-11-08"
+                    }
+                ],
+                "cname": []
+            },
+            "hosting": [
+                {
+                    "ip": "192.0.2.10",
+                    "asn": {
+                        "asn": 64496,
+                        "name": "EXAMPLE-AS",
+                        "domain": "example.net",
+                        "type": "hosting",
+                        "prefix": "192.0.2.0/24",
+                        "country": "US",
+                        "rpki_status": "valid"
+                    }
+                },
+                {
+                    "ip": "2001:db8::10",
+                    "asn": {
+                        "asn": 64496,
+                        "name": "EXAMPLE-AS",
+                        "domain": "example.net",
+                        "type": "hosting",
+                        "prefix": "2001:db8::/32",
+                        "country": "US",
+                        "rpki_status": "valid"
+                    }
+                }
+            ],
+            "reverse_ip": {
+                "ip": "192.0.2.10",
+                "total": 3,
+                "domains": [
+                    "example.net",
+                    "example.org",
+                    "shop.example"
+                ]
+            },
+            "cohosted_domains": {
+                "ip": "192.0.2.10",
+                "total": 3,
+                "domains": [
+                    "example.net",
+                    "example.org",
+                    "shop.example"
+                ]
+            },
+            "reverse_ns": {
+                "total": 0,
+                "domains": []
+            },
+            "reverse_mx": {
+                "total": 1,
+                "domains": [
+                    "example.net"
+                ]
+            },
+            "company": {
+                "name": "Example Corp",
+                "domain": "example.com",
+                "type": "business",
+                "country": "US"
+            },
+            "ip_ranges": {
+                "domain": "example.com",
+                "redirects_to": "",
+                "total": 2,
+                "ipv4": 512,
+                "domains": [
+                    {
+                        "domain": "example.com",
+                        "total": 1,
+                        "ipv4": 256
+                    },
+                    {
+                        "domain": "example.org",
+                        "total": 1,
+                        "ipv4": 256
+                    }
+                ],
+                "ranges": [
+                    {
+                        "range": "192.0.2.0/24",
+                        "name": "EXAMPLE-NET",
+                        "country": "US",
+                        "domain": "example.com"
+                    },
+                    {
+                        "range": "198.51.100.0/24",
+                        "name": "EXAMPLE-NET",
+                        "country": "US",
+                        "domain": "example.org"
+                    }
+                ]
+            },
+            "disposable": {},
+            "web": {
+                "url": "https://example.com/",
+                "title": "Example Domain",
+                "description": "",
+                "last_seen": "2026-11-18",
+                "links": {
+                    "total": 1,
+                    "hosts": [
+                        "www.iana.org"
+                    ]
+                }
+            },
+            "redirects": {
+                "total": 2,
+                "domains": [
+                    "example.net",
+                    "example.org"
+                ]
+            },
+            "backlinks": {
+                "total": 3,
+                "domains": [
+                    "docs.example",
+                    "news.example",
+                    "wiki.example"
+                ]
+            }
+        },
+        "outputFields": [
+            {
+                "key": "domain",
+                "label": "Domain",
+                "type": "string"
+            },
+            {
+                "key": "is_registered",
+                "label": "Is Registered",
+                "type": "boolean"
+            },
+            {
+                "key": "is_disposable",
+                "label": "Is Disposable",
+                "type": "boolean"
+            },
+            {
+                "key": "has_a",
+                "label": "Has A",
+                "type": "boolean"
+            },
+            {
+                "key": "has_aaaa",
+                "label": "Has AAAA",
+                "type": "boolean"
+            },
+            {
+                "key": "has_mx",
+                "label": "Has MX",
+                "type": "boolean"
+            },
+            {
+                "key": "has_ns",
+                "label": "Has NS",
+                "type": "boolean"
+            },
+            {
+                "key": "has_cname",
+                "label": "Has CNAME",
+                "type": "boolean"
+            },
+            {
+                "key": "reverse_ip__ip",
+                "label": "Reverse IP IP",
+                "type": "string"
+            },
+            {
+                "key": "reverse_ip__total",
+                "label": "Reverse IP Total",
+                "type": "integer"
+            },
+            {
+                "key": "reverse_ip__domains",
+                "label": "Reverse IP Domains",
+                "type": "string",
+                "list": true
+            },
+            {
+                "key": "cohosted_domains__ip",
+                "label": "Cohosted Domains IP",
+                "type": "string"
+            },
+            {
+                "key": "cohosted_domains__total",
+                "label": "Cohosted Domains Total",
+                "type": "integer"
+            },
+            {
+                "key": "cohosted_domains__domains",
+                "label": "Cohosted Domains Domains",
+                "type": "string",
+                "list": true
+            },
+            {
+                "key": "reverse_ns__total",
+                "label": "Reverse NS Total",
+                "type": "integer"
+            },
+            {
+                "key": "reverse_ns__domains",
+                "label": "Reverse NS Domains",
+                "type": "string",
+                "list": true
+            },
+            {
+                "key": "reverse_mx__total",
+                "label": "Reverse MX Total",
+                "type": "integer"
+            },
+            {
+                "key": "reverse_mx__domains",
+                "label": "Reverse MX Domains",
+                "type": "string",
+                "list": true
+            },
+            {
+                "key": "company__name",
+                "label": "Company Name",
+                "type": "string"
+            },
+            {
+                "key": "company__domain",
+                "label": "Company Domain",
+                "type": "string"
+            },
+            {
+                "key": "company__type",
+                "label": "Company Type",
+                "type": "string"
+            },
+            {
+                "key": "company__country",
+                "label": "Company Country",
+                "type": "string"
+            },
+            {
+                "key": "ip_ranges__domain",
+                "label": "IP Ranges Domain",
+                "type": "string"
+            },
+            {
+                "key": "ip_ranges__redirects_to",
+                "label": "IP Ranges Redirects To",
+                "type": "string"
+            },
+            {
+                "key": "ip_ranges__total",
+                "label": "IP Ranges Total",
+                "type": "integer"
+            },
+            {
+                "key": "ip_ranges__ipv4",
+                "label": "IP Ranges Ipv4",
+                "type": "integer"
+            },
+            {
+                "key": "disposable__confidence",
+                "label": "Disposable Confidence",
+                "type": "string"
+            },
+            {
+                "key": "disposable__providers",
+                "label": "Disposable Providers",
+                "type": "string",
+                "list": true
+            },
+            {
+                "key": "disposable__first_seen",
+                "label": "Disposable First Seen",
+                "type": "string"
+            },
+            {
+                "key": "disposable__last_seen",
+                "label": "Disposable Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "web__url",
+                "label": "Web URL",
+                "type": "string"
+            },
+            {
+                "key": "web__title",
+                "label": "Web Title",
+                "type": "string"
+            },
+            {
+                "key": "web__description",
+                "label": "Web Description",
+                "type": "string"
+            },
+            {
+                "key": "web__last_seen",
+                "label": "Web Last Seen",
+                "type": "string"
+            },
+            {
+                "key": "web__links__total",
+                "label": "Web Links Total",
+                "type": "integer"
+            },
+            {
+                "key": "web__links__hosts",
+                "label": "Web Links Hosts",
+                "type": "string",
+                "list": true
+            },
+            {
+                "key": "redirects__total",
+                "label": "Redirects Total",
+                "type": "integer"
+            },
+            {
+                "key": "redirects__domains",
+                "label": "Redirects Domains",
+                "type": "string",
+                "list": true
+            },
+            {
+                "key": "backlinks__total",
+                "label": "Backlinks Total",
+                "type": "integer"
+            },
+            {
+                "key": "backlinks__domains",
+                "label": "Backlinks Domains",
+                "type": "string",
+                "list": true
+            }
+        ]
+    }
+}
