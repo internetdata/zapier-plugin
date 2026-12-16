@@ -22,6 +22,7 @@
             "is_web": false,
             "is_dns_resolver": false,
             "is_bittorrent": false,
+            "is_place": false,
             "location": {
                 "continent": "EU",
                 "continent_name": "Europe",
@@ -72,6 +73,7 @@
             "web": [],
             "dns_resolver": {},
             "bittorrent": {},
+            "place": {},
             "asn": {
                 "asn": 9009,
                 "name": "M247 Europe SRL",
@@ -230,6 +232,11 @@
             {
                 "key": "is_bittorrent",
                 "label": "Is BitTorrent",
+                "type": "boolean"
+            },
+            {
+                "key": "is_place",
+                "label": "Is Place",
                 "type": "boolean"
             },
             {
@@ -745,6 +752,51 @@
                 "label": "BitTorrent Clients",
                 "type": "string",
                 "list": true
+            },
+            {
+                "key": "place__category",
+                "label": "Place Category",
+                "type": "string"
+            },
+            {
+                "key": "place__name",
+                "label": "Place Name",
+                "type": "string"
+            },
+            {
+                "key": "place__brand",
+                "label": "Place Brand",
+                "type": "string"
+            },
+            {
+                "key": "place__latitude",
+                "label": "Place Latitude",
+                "type": "number"
+            },
+            {
+                "key": "place__longitude",
+                "label": "Place Longitude",
+                "type": "number"
+            },
+            {
+                "key": "place__city",
+                "label": "Place City",
+                "type": "string"
+            },
+            {
+                "key": "place__country",
+                "label": "Place Country",
+                "type": "string"
+            },
+            {
+                "key": "place__iata",
+                "label": "Place Iata",
+                "type": "string"
+            },
+            {
+                "key": "place__confidence",
+                "label": "Place Confidence",
+                "type": "string"
             },
             {
                 "key": "location__continent",
