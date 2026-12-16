@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.0.3 - 2026-12-16
+
+### Features
+
+- Answer IP Place, and say a spent quota stops the Zap ([`dbd3868`](https://github.com/internetdata/zapier-plugin/commit/dbd386890b8961b2a106bf83cbb032280795f26e))
+
 ## 1.0.2 - 2026-12-15
 
 ### Features
