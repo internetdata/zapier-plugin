@@ -17,7 +17,7 @@ It looks up an IP address, an AS or a domain in a Zap, and hands every field of 
 
 | Action | Input | Answers |
 |---|---|---|
-| Look Up IP Address | An IPv4 or IPv6 address, and optionally the request's User-Agent | Where it is, the AS, company and hostname behind it, and whether it's a VPN, proxy, Tor exit, relay, hosting, bot, carrier or satellite address, and the place its network serves |
+| Look Up IP Address | An IPv4 or IPv6 address, and optionally the request's User-Agent | Where it is, the AS, company and hostname behind it, and whether it's a VPN, proxy, Tor node, relay, hosting, bot, carrier or satellite address, and the place its network serves |
 | Look Up Autonomous System | An AS number, as `AS15169` or `15169` | The AS's name, country, registry and allocation date, its type, prefixes, peers and upstreams, and the domains it hosts |
 | Look Up Domain | A domain, such as `example.com` | Whether it's registered, its DNS records and the networks they point to |
 
