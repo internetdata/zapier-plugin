@@ -53,6 +53,16 @@ test('throttles on 429, for as long as the API asks', () => {
         });
 });
 
+test('fails a used-up quota at once, which carries no Retry-After', () => {
+    assert.throws(() => handleErrors(answer(429, { error: 'monthly quota used up' }), z), (err) => {
+        const parsed = JSON.parse(err.message);
+        assert.equal(err.name, 'AppError');
+        assert.equal(parsed.code, 'QuotaUsedUp');
+        assert.equal(parsed.message, 'monthly quota used up');
+        return true;
+    });
+});
+
 test('fails any other refusal in the API\'s words, or with its status', () => {
     assert.throws(() => handleErrors(answer(400, { error: 'not an IP address' }), z), /not an IP address/);
     assert.throws(() => handleErrors(answer(502, '<html>'), z), /HTTP 502/);

@@ -49,12 +49,28 @@ for (const authData of key === '' ? [{}] : [{}, { apiKey: key }]) {
     });
 }
 
-test('refuses an address that is not one, in the API\'s words', async () => {
-    await assert.rejects(appTester(App.searches.ip.operation.perform, { authData: {}, inputData: { ip: 'nope' } }),
+// `abc.de` is a domain and `myip` the caller, both of which the API's path answers, with no flag a Zap could act on.
+for (const text of ['abc.de', 'myip', 'nope']) {
+    test(`refuses ${text} as an IP address`, async () => {
+        await assert.rejects(appTester(App.searches.ip.operation.perform, { authData: {}, inputData: { ip: text } }),
+            /is not an IP address/);
+    });
+}
+
+test('refuses a malformed address in the API\'s words', async () => {
+    await assert.rejects(appTester(App.searches.ip.operation.perform, { authData: {}, inputData: { ip: '1.2.3.999' } }),
         (err) => {
-            assert.ok(JSON.parse(err.message).message.length > 0);
+            assert.equal(JSON.parse(err.message).status, 400);
             return true;
         });
+});
+
+test('looks up an IPv6 address', async () => {
+    const [answer] = await appTester(App.searches.ip.operation.perform, {
+        authData: {},
+        inputData: { ip: '2001:4860:4860::8888' },
+    });
+    assert.equal(answer.ip, '2001:4860:4860::8888');
 });
 
 test('refuses a key that is not one', async () => {

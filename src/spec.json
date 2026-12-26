@@ -779,8 +779,18 @@
                 "type": "number"
             },
             {
+                "key": "place__coord_precision",
+                "label": "Place Coord Precision",
+                "type": "string"
+            },
+            {
                 "key": "place__city",
                 "label": "Place City",
+                "type": "string"
+            },
+            {
+                "key": "place__region",
+                "label": "Place Region",
                 "type": "string"
             },
             {

@@ -6,6 +6,10 @@ import spec from './spec.json' with { type: 'json' };
 
 // Each search answers with the API's whole answer, so a field the key's plan gains or loses needs no release.
 
+// The API's paths hold more than addresses: `myip` answers for whoever asks, which here is Zapier, and `abc.de` is a domain.
+// What passes this and is no address, the API refuses.
+const ADDRESS = /^(?:\d{1,3}(?:\.\d{1,3}){3}|[\da-f.]*:[\da-f.:]*(?:%\S+)?)$/i;
+
 // Each search's sample and output fields, which scripts/spec.mjs writes from the published API spec and the
 // suite holds to Zapier's schema.
 interface Described {
@@ -38,9 +42,13 @@ export const ip = defineSearch({
             },
         ],
         perform: async (z: ZObject, bundle: Bundle) => {
+            const address = required(z, bundle.inputData.ip);
+            if (!ADDRESS.test(address)) {
+                throw new z.errors.Error(`"${address}" is not an IP address.`, 'InvalidInput', 400);
+            }
             const agent = text(bundle.inputData.user_agent);
             const params: Record<string, string> = agent === '' ? {} : { user_agent: agent };
-            return lookup(z, `/${encodeURIComponent(required(z, bundle.inputData.ip))}`, params);
+            return lookup(z, `/${encodeURIComponent(address)}`, params);
         },
         sample: described('ip').sample,
         outputFields: described('ip').outputFields,
