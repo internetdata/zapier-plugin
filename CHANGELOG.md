@@ -2,6 +2,17 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.0.4 - 2026-12-26
+
+### Features
+
+- List a place's region, and how exact its point is, among what an IP lookup answers ([`74497cd`](https://github.com/internetdata/zapier-plugin/commit/74497cd95dc64ef45a69e6bfa8640ff7ebbd8b55))
+
+### Fixes
+
+- Refuse a domain or `myip` typed as an IP address, which came back with no VPN flag at all ([`74497cd`](https://github.com/internetdata/zapier-plugin/commit/74497cd95dc64ef45a69e6bfa8640ff7ebbd8b55))
+- Stop the Zap at once when your quota is used up, in place of trying again every minute ([`74497cd`](https://github.com/internetdata/zapier-plugin/commit/74497cd95dc64ef45a69e6bfa8640ff7ebbd8b55)), ([`eb883cf`](https://github.com/internetdata/zapier-plugin/commit/eb883cf7091eb87b9263baea22d7d818dc156194))
+
 ## 1.0.3 - 2026-12-16
 
 ### Features

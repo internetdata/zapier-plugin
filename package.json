@@ -1,6 +1,6 @@
 {
     "name": "internetdata-zapier",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "description": "Look up IP addresses, ASNs and domains in InternetData from Zapier.",
     "license": "MIT",
     "private": true,
