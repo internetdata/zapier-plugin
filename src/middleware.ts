@@ -12,8 +12,6 @@ export const USER_AGENT = `internetdata-zapier/${packageJson.version}`;
 export const CAPPED = 'Your organization\'s quota is used up, so this answer has the basics alone. Lookups ' +
     'answer in full again once the quota resets, or on a paid plan once the overage cap is raised in Billing.';
 
-const SPENT = 'Your organization\'s quota is used up. Lookups answer again once it resets.';
-
 export const addHeaders: BeforeRequestMiddleware = (request, _z, bundle) => {
     request.headers = { ...request.headers, 'User-Agent': USER_AGENT };
     const key = bundle.authData?.apiKey;
@@ -28,13 +26,16 @@ export const handleErrors: AfterResponseMiddleware = (response, z) => {
         throw new z.errors.Error(apiMessage(response) ?? 'The API key was refused.', 'AuthenticationError', 401);
     }
     if (response.status === 429) {
-        // `Retry-After` marks a rate limit, over within a minute. A used-up quota carries none, and stays used up until
-        // it resets, so Zapier holding the step and trying again would only delay the news.
-        const wait = Number(response.getHeader('retry-after'));
-        if (!(wait > 0)) {
-            throw new z.errors.Error(apiMessage(response) ?? SPENT, 'QuotaUsedUp', 429);
+        // The API sends `Retry-After` with a rate limit, over within a minute, and none with a used-up quota, which stays
+        // used up until it resets: Zapier holding the step and trying again would only delay the news. A 429 that isn't
+        // in the API's words came from something on the way, so it counts as a rate limit.
+        const message = apiMessage(response);
+        const after = response.getHeader('retry-after');
+        if (message !== undefined && !after) {
+            throw new z.errors.Error(message, 'QuotaUsedUp', 429);
         }
-        throw new z.errors.ThrottledError(apiMessage(response) ?? 'Too many lookups at once.', wait);
+        const wait = Number(after);
+        throw new z.errors.ThrottledError(message ?? 'Too many lookups at once.', wait > 0 ? wait : 60);
     }
     if (response.status >= 400) {
         throw failure(z, response);

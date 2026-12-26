@@ -63,6 +63,21 @@ test('fails a used-up quota at once, which carries no Retry-After', () => {
     });
 });
 
+test('holds the step a minute on a 429 whose wait it cannot read, or that the API did not write', () => {
+    const cases = [
+        answer(429, { error: 'rate limit exceeded' }, { 'retry-after': '0' }),
+        answer(429, { error: 'rate limit exceeded' }, { 'retry-after': 'Wed, 21 Oct 2026 07:28:00 GMT' }),
+        answer(429, '<html>'),
+    ];
+    for (const response of cases) {
+        assert.throws(() => handleErrors(response, z), (err) => {
+            assert.equal(err.name, 'ThrottledError');
+            assert.equal(JSON.parse(err.message).delay, 60);
+            return true;
+        });
+    }
+});
+
 test('fails any other refusal in the API\'s words, or with its status', () => {
     assert.throws(() => handleErrors(answer(400, { error: 'not an IP address' }), z), /not an IP address/);
     assert.throws(() => handleErrors(answer(502, '<html>'), z), /HTTP 502/);
