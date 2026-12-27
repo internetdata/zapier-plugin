@@ -300,6 +300,11 @@
                 "type": "string"
             },
             {
+                "key": "resproxy__match",
+                "label": "Resproxy Match",
+                "type": "string"
+            },
+            {
                 "key": "resproxy__provider",
                 "label": "Resproxy Provider",
                 "type": "string"
@@ -335,6 +340,11 @@
                 "type": "integer"
             },
             {
+                "key": "dcproxy__match",
+                "label": "Dcproxy Match",
+                "type": "string"
+            },
+            {
                 "key": "dcproxy__provider",
                 "label": "Dcproxy Provider",
                 "type": "string"
@@ -368,6 +378,11 @@
                 "key": "dcproxy__providers_num",
                 "label": "Dcproxy Providers Num",
                 "type": "integer"
+            },
+            {
+                "key": "mobproxy__match",
+                "label": "Mobproxy Match",
+                "type": "string"
             },
             {
                 "key": "mobproxy__provider",
