@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.0.5 - 2026-12-27
+
+### Features
+
+- List whether a residential or mobile proxy was seen at the address itself or in its IPv6 block, among what an IP lookup answers ([`b7ab784`](https://github.com/internetdata/zapier-plugin/commit/b7ab784bcde8e4bf87a9466f3994d2540a6ed93a))
+
 ## 1.0.4 - 2026-12-26
 
 ### Features
