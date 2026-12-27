@@ -61,15 +61,14 @@ function describe(spec, lookup) {
     if (!sample) {
         throw new Error(`GET ${lookup.path} has no example named ${lookup.example}`);
     }
-    // A capped answer fails the search, so no answer a Zap maps carries the flag.
-    delete sample.cap_reached;
     return { sample: sample, outputFields: fieldsOf(spec, resolve(spec, answer.schema), '', 0) };
 }
 
 function fieldsOf(spec, schema, prefix, depth) {
     const fields = [];
     for (const [name, raw] of Object.entries(schema.properties ?? {})) {
-        if (prefix === '' && name === 'cap_reached') {
+        // The spec keeps a member no answer carries any more until the libraries' next major.
+        if (raw.deprecated) {
             continue;
         }
         const prop = resolve(spec, raw);

@@ -122,10 +122,6 @@
             "reverse_ip": {
                 "total": 0,
                 "domains": []
-            },
-            "hosted_domains": {
-                "total": 0,
-                "domains": []
             }
         },
         "outputFields": [
@@ -1110,17 +1106,6 @@
                 "list": true
             },
             {
-                "key": "hosted_domains__total",
-                "label": "Hosted Domains Total",
-                "type": "integer"
-            },
-            {
-                "key": "hosted_domains__domains",
-                "label": "Hosted Domains Domains",
-                "type": "string",
-                "list": true
-            },
-            {
                 "key": "user_agent__agent",
                 "label": "User Agent Agent",
                 "type": "string"
@@ -1231,13 +1216,6 @@
                 3503
             ],
             "reverse_asn": {
-                "total": 51759,
-                "domains": [
-                    "fotopedia.com",
-                    "kissfm.ro"
-                ]
-            },
-            "hosted_domains": {
                 "total": 51759,
                 "domains": [
                     "fotopedia.com",
@@ -1364,17 +1342,6 @@
                 "label": "Reverse ASN Domains",
                 "type": "string",
                 "list": true
-            },
-            {
-                "key": "hosted_domains__total",
-                "label": "Hosted Domains Total",
-                "type": "integer"
-            },
-            {
-                "key": "hosted_domains__domains",
-                "label": "Hosted Domains Domains",
-                "type": "string",
-                "list": true
             }
         ]
     },
@@ -1447,15 +1414,6 @@
                 }
             ],
             "reverse_ip": {
-                "ip": "192.0.2.10",
-                "total": 3,
-                "domains": [
-                    "example.net",
-                    "example.org",
-                    "shop.example"
-                ]
-            },
-            "cohosted_domains": {
                 "ip": "192.0.2.10",
                 "total": 3,
                 "domains": [
@@ -1595,22 +1553,6 @@
             {
                 "key": "reverse_ip__domains",
                 "label": "Reverse IP Domains",
-                "type": "string",
-                "list": true
-            },
-            {
-                "key": "cohosted_domains__ip",
-                "label": "Cohosted Domains IP",
-                "type": "string"
-            },
-            {
-                "key": "cohosted_domains__total",
-                "label": "Cohosted Domains Total",
-                "type": "integer"
-            },
-            {
-                "key": "cohosted_domains__domains",
-                "label": "Cohosted Domains Domains",
                 "type": "string",
                 "list": true
             },
