@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.0.7 - 2027-01-02
+
+### Features
+
+- List how the registry records an abuse contact, as a shared account or a person, among what an IP lookup answers ([`d1d9d74`](https://github.com/internetdata/zapier-plugin/commit/d1d9d7498637ccebf49001bb57c2a55c4e179e0f))
+
 ## 1.0.6 - 2026-12-27
 
 ### Fixes
