@@ -98,7 +98,8 @@
                 "country": "AT",
                 "network": "146.70.116.0-146.70.116.255",
                 "validated": false,
-                "unvalidated_since": ""
+                "unvalidated_since": "",
+                "kind": "role"
             },
             "whois": {
                 "id": "M247-LTD-Vienna",
@@ -1017,6 +1018,11 @@
             {
                 "key": "abuse__unvalidated_since",
                 "label": "Abuse Unvalidated Since",
+                "type": "string"
+            },
+            {
+                "key": "abuse__kind",
+                "label": "Abuse Kind",
                 "type": "string"
             },
             {
